@@ -1,0 +1,62 @@
+{
+  "project": "046",
+  "date": "2026-12-02",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "platform": "Darwin arm64",
+  "python": "Python 3.10.11",
+  "unit_cases": 10,
+  "unit_assertions": 364234,
+  "randomized_simulations": 600,
+  "integration_tests": 17,
+  "checks": {
+    "normal": "PASS",
+    "debug": "PASS",
+    "test": "PASS",
+    "asan": "PASS",
+    "ubsan": "PASS",
+    "coverage": "PASS",
+    "demo": "PASS"
+  },
+  "coverage": {
+    "branches": {
+      "count": 342,
+      "covered": 300,
+      "notcovered": 42,
+      "percent": 87.71929824561403
+    },
+    "functions": {
+      "count": 22,
+      "covered": 22,
+      "percent": 100
+    },
+    "instantiations": {
+      "count": 23,
+      "covered": 23,
+      "percent": 100
+    },
+    "lines": {
+      "count": 364,
+      "covered": 358,
+      "percent": 98.35164835164835
+    },
+    "mcdc": {
+      "count": 0,
+      "covered": 0,
+      "notcovered": 0,
+      "percent": 0
+    },
+    "regions": {
+      "count": 533,
+      "covered": 506,
+      "notcovered": 27,
+      "percent": 94.93433395872421
+    }
+  },
+  "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+  "tsan": "Not applicable: single-threaded simulation.",
+  "learning": {
+    "documentationReviewed": false,
+    "personalWalkthrough": false,
+    "independentChange": false
+  }
+}

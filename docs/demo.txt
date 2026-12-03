@@ -1,0 +1,32 @@
+$ make demo
+build/sched-sim --demo
+ALGORITHM	FCFS
+RUN	A	0	5
+RUN	B	5	8
+RUN	C	8	9
+JOB	A	completion=5	turnaround=5	waiting=0	response=0	first_start=0
+JOB	B	completion=8	turnaround=7	waiting=4	response=4	first_start=5
+JOB	C	completion=9	turnaround=7	waiting=6	response=6	first_start=8
+AVERAGES	turnaround=6.33	waiting=3.33	response=3.33
+CPU	busy=9	elapsed=9	utilization=100.00%
+ALGORITHM	SJF
+RUN	A	0	5
+RUN	C	5	6
+RUN	B	6	9
+JOB	A	completion=5	turnaround=5	waiting=0	response=0	first_start=0
+JOB	B	completion=9	turnaround=8	waiting=5	response=5	first_start=6
+JOB	C	completion=6	turnaround=4	waiting=3	response=3	first_start=5
+AVERAGES	turnaround=5.67	waiting=2.67	response=2.67
+CPU	busy=9	elapsed=9	utilization=100.00%
+ALGORITHM	RR	quantum=2
+RUN	A	0	2
+RUN	B	2	4
+RUN	C	4	5
+RUN	A	5	7
+RUN	B	7	8
+RUN	A	8	9
+JOB	A	completion=9	turnaround=9	waiting=4	response=0	first_start=0
+JOB	B	completion=8	turnaround=7	waiting=4	response=1	first_start=2
+JOB	C	completion=5	turnaround=3	waiting=2	response=2	first_start=4
+AVERAGES	turnaround=6.33	waiting=3.33	response=1.00
+CPU	busy=9	elapsed=9	utilization=100.00%
